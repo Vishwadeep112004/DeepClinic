@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="D-Ncol Spray My Account - Login and Register">
+  <title>My Account - D-Ncol Spray</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+  <div class="navbar">
+    <a href="index.html" class="navbar-brand">D-Ncol</a>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="shop.html" class="nav-link">Shop</a></li>
+      <li><a href="my-account.html" class="nav-link active">My Account</a></li>
+      <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>My Account</h1>
+    <p>Access your account, view orders, and manage your recovery journey with D-Ncol.</p>
+  </div>
+</section>
+
+<!-- Account Section -->
+<section class="section section-white">
+  <div class="container">
+    <div style="max-width: 1000px; margin: 0 auto;">
+      
+      <!-- Login Form -->
+      <div id="loginForm" style="margin-bottom: 3rem;">
+        <div class="form-container" style="max-width: 500px;">
+          <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-dark);">Welcome Back</h2>
+          <p style="text-align: center; color: var(--text-gray); margin-bottom: 2rem;">Sign in to your D-Ncol account</p>
+          
+          <form id="loginForm" onsubmit="return false;">
+            <div class="form-group">
+              <label for="loginEmail">Email Address</label>
+              <input type="email" id="loginEmail" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <input type="password" id="loginPassword" name="password" placeholder="••••••••" required>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+              <label style="display: flex; align-items: center; cursor: pointer;">
+                <input type="checkbox" name="remember" style="margin-right: 0.5rem; cursor: pointer;">
+                <span style="color: var(--text-gray);">Remember me</span>
+              </label>
+              <a href="#" style="color: var(--secondary-green); font-weight: 500;">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.875rem; font-size: 1rem;">Sign In</button>
+          </form>
+
+          <p style="text-align: center; color: var(--text-gray); margin-top: 1.5rem;">
+            Don't have an account? 
+            <a href="#" onclick="toggleAuthForm()" style="color: var(--secondary-green); font-weight: 600;">Create one</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Register Form -->
+      <div id="registerForm" style="display: none;">
+        <div class="form-container" style="max-width: 500px;">
+          <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-dark);">Create Your Account</h2>
+          <p style="text-align: center; color: var(--text-gray); margin-bottom: 2rem;">Join us on your recovery journey</p>
+          
+          <form id="registerForm" onsubmit="return false;">
+            <div class="form-group">
+              <label for="registerName">Full Name</label>
+              <input type="text" id="registerName" name="name" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="registerEmail">Email Address</label>
+              <input type="email" id="registerEmail" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="registerPassword">Password</label>
+              <input type="password" id="registerPassword" name="password" placeholder="At least 6 characters" required>
+            </div>
+
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password</label>
+              <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; margin-bottom: 1.5rem;">
+              <input type="checkbox" id="terms" name="terms" required style="margin-right: 0.75rem; margin-top: 0.3rem; cursor: pointer;">
+              <label for="terms" style="color: var(--text-gray); font-size: 0.95rem; cursor: pointer;">
+                I agree to the Terms of Service and acknowledge that this product is not a substitute for professional medical advice
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.875rem; font-size: 1rem;">Create Account</button>
+          </form>
+
+          <p style="text-align: center; color: var(--text-gray); margin-top: 1.5rem;">
+            Already have an account? 
+            <a href="#" onclick="toggleAuthForm()" style="color: var(--secondary-green); font-weight: 600;">Sign in</a>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Account Features Section -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-title">
+      <h2>Your Account Features</h2>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">📦</div>
+        <h3>Order History</h3>
+        <p>Track all your D-Ncol purchases and delivery status in one place. Stay updated on your orders anytime.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👤</div>
+        <h3>Profile Management</h3>
+        <p>Update your personal information, manage addresses, and keep your account details secure.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💳</div>
+        <h3>Payment Methods</h3>
+        <p>Securely store and manage your payment methods for faster checkout and convenient purchases.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔔</div>
+        <h3>Notifications</h3>
+        <p>Get updates on order status, new products, helpful recovery tips, and exclusive offers.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💬</div>
+        <h3>Support Tickets</h3>
+        <p>Contact our support team directly and track the status of your inquiries. We're here to help.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔒</div>
+        <h3>Security</h3>
+        <p>Your account is protected with industry-standard security. We take your privacy seriously.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Create an Account Section -->
+<section class="section section-white">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Create an Account?</h2>
+    </div>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      <ul style="list-style: none;">
+        <li style="padding: 1.25rem 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: flex-start;">
+          <span style="color: var(--secondary-green); font-size: 1.5rem; margin-right: 1rem; flex-shrink: 0;">✓</span>
+          <div>
+            <strong style="color: var(--primary-dark); font-size: 1.05rem;">Faster Checkout</strong>
+            <p style="color: var(--text-gray); margin-top: 0.5rem; margin-bottom: 0;">Save your information for quicker and easier purchases.</p>
+          </div>
+        </li>
+        <li style="padding: 1.25rem 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: flex-start;">
+          <span style="color: var(--secondary-green); font-size: 1.5rem; margin-right: 1rem; flex-shrink: 0;">✓</span>
+          <div>
+            <strong style="color: var(--primary-dark); font-size: 1.05rem;">Order Tracking</strong>
+            <p style="color: var(--text-gray); margin-top: 0.5rem; margin-bottom: 0;">Monitor your orders in real-time and receive delivery updates.</p>
+          </div>
+        </li>
+        <li style="padding: 1.25rem 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: flex-start;">
+          <span style="color: var(--secondary-green); font-size: 1.5rem; margin-right: 1rem; flex-shrink: 0;">✓</span>
+          <div>
+            <strong style="color: var(--primary-dark); font-size: 1.05rem;">Exclusive Offers</strong>
+            <p style="color: var(--text-gray); margin-top: 0.5rem; margin-bottom: 0;">Receive special discounts and promotions available only to account holders.</p>
+          </div>
+        </li>
+        <li style="padding: 1.25rem 0; border-bottom: 1px solid var(--border-light); display: flex; align-items: flex-start;">
+          <span style="color: var(--secondary-green); font-size: 1.5rem; margin-right: 1rem; flex-shrink: 0;">✓</span>
+          <div>
+            <strong style="color: var(--primary-dark); font-size: 1.05rem;">Priority Support</strong>
+            <p style="color: var(--text-gray); margin-top: 0.5rem; margin-bottom: 0;">Access dedicated customer support for all your questions and concerns.</p>
+          </div>
+        </li>
+        <li style="padding: 1.25rem 0; display: flex; align-items: flex-start;">
+          <span style="color: var(--secondary-green); font-size: 1.5rem; margin-right: 1rem; flex-shrink: 0;">✓</span>
+          <div>
+            <strong style="color: var(--primary-dark); font-size: 1.05rem;">Personal Profile</strong>
+            <p style="color: var(--text-gray); margin-top: 0.5rem; margin-bottom: 0;">Keep all your personal and payment information secure in one place.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Security & Privacy Section -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-title">
+      <h2>Your Security & Privacy Matter</h2>
+    </div>
+
+    <div style="max-width: 800px; margin: 0 auto; background-color: var(--white); padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow);">
+      <p style="color: var(--text-gray); line-height: 1.8; margin-bottom: 1rem;">
+        We take your privacy and security seriously. Your account information is protected with industry-standard encryption and security protocols.
+      </p>
+      <ul style="list-style: none; margin-top: 1.5rem;">
+        <li style="color: var(--text-gray); margin-bottom: 1rem; display: flex; align-items: center;">
+          <span style="color: var(--secondary-green); margin-right: 0.75rem;">🔒</span>
+          <span>Your password is securely encrypted and never stored in plain text</span>
+        </li>
+        <li style="color: var(--text-gray); margin-bottom: 1rem; display: flex; align-items: center;">
+          <span style="color: var(--secondary-green); margin-right: 0.75rem;">🔒</span>
+          <span>All payment information is processed securely through trusted payment gateways</span>
+        </li>
+        <li style="color: var(--text-gray); margin-bottom: 1rem; display: flex; align-items: center;">
+          <span style="color: var(--secondary-green); margin-right: 0.75rem;">🔒</span>
+          <span>We never share your personal information with third parties</span>
+        </li>
+        <li style="color: var(--text-gray); display: flex; align-items: center;">
+          <span style="color: var(--secondary-green); margin-right: 0.75rem;">🔒</span>
+          <span>You can update or delete your account information anytime</span>
+        </li>
+      </ul>
+      <p style="color: var(--text-gray); font-size: 0.9rem; margin-top: 1.5rem; border-top: 1px solid var(--border-light); padding-top: 1.5rem;">
+        For more information, please review our <strong>Privacy Policy</strong> and <strong>Terms of Service</strong>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Need Help Section -->
+<section class="section section-white">
+  <div class="container">
+    <div style="max-width: 700px; margin: 0 auto; text-align: center; background-color: var(--light-gray); padding: 3rem 2rem; border-radius: 1rem;">
+      <h2>Need Help?</h2>
+      <p style="margin-bottom: 1.5rem; color: var(--text-gray);">Having trouble with your account or need assistance? Our support team is here to help.</p>
+      <a href="contact.html" class="btn btn-primary">Contact Support</a>
+      <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-gray);">
+        Email us at <strong>support@d-ncol.com</strong> or use the contact form
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-brand">D-Ncol Spray</div>
+    <div class="footer-message">
+      <p>Supporting your journey to recovery with hope, respect, and compassion.</p>
+    </div>
+    <div class="footer-disclaimer">
+      <p><strong>Disclaimer:</strong> Results may vary from person to person. This product is not a substitute for professional medical advice. Please consult a healthcare professional before use. D-Ncol is designed to support addiction recovery as part of a comprehensive treatment plan.</p>
+      <p style="margin-top: 1rem;">© 2025 D-Ncol Spray. All rights reserved. | Privacy Policy | Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
